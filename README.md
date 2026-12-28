@@ -110,7 +110,6 @@ They document the major stages of the project, including:
 - EC2 instance creation.
 - EKS cluster creation.
 - LoadBalancer service creation.
-- Healthy targets
 - Networking provisioned by eksctl
 - Successful access to the NGINX web page.
 
