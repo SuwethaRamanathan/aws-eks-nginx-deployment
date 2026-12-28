@@ -89,16 +89,16 @@ aws-eks-nginx-deployment/
 │   └── architecture.png
 │
 └── screenshots/
-    ├── 01-ec2-instance.png
-    ├── 02-aws-cli-installation.png
-    ├── 03-kubectl-installation.png
-    ├── 04-eksctl-installation.png
-    ├── 05-eks-cluster-creation.png
-    ├── 06-cluster-nodes.png
-    ├── 07-nginx-deployment.png
-    ├── 08-nginx-pods.png
-    ├── 09-loadbalancer-service.png
-    └── 10-nginx-homepage.png
+    ├── 01-Auto Scaling group.png
+    ├── 02-EC2 Instances.png
+    ├── 03-EKS Cluster.png
+    ├── 04-Internet Gateway.png
+    ├── 05-Load Balancer.png
+    ├── 06-NGINX.png
+    ├── 07-Route Tables.png
+    ├── 08-Security Group.png
+    ├── 09-Subnets.png
+    └── 10-VPC.png
 ```
 
 ## Project Implementation Screenshots
