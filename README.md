@@ -76,18 +76,13 @@ aws-eks-nginx-deployment/
 │
 ├── README.md
 ├── INSTALLATION.md
-├── ARCHITECTURE.md
-├── TROUBLESHOOTING.md
+├── architecture.png
 ├── LICENSE
 ├── .gitignore
 │
 ├── kubernetes/
 │   ├── deployment.yaml
 │   └── service.yaml
-│
-├── diagrams/
-│   └── architecture.png
-│
 └── screenshots/
     ├── 01-Auto Scaling group.png
     ├── 02-EC2 Instances.png
