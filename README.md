@@ -1,16 +1,16 @@
-# AWS EKS NGINX Deployment using Kubernetes LoadBalancer
+AWS EKS NGINX Deployment using Kubernetes LoadBalancer
 
-## 📌 Project Overview
+Project Overview
 
 This project demonstrates the deployment of an NGINX web application on **Amazon Elastic Kubernetes Service (EKS)** using Kubernetes.
 
-The application is deployed inside an EKS cluster and exposed to the internet using a Kubernetes Service of type `LoadBalancer`, which provisions an AWS Classic Load Balancer to handle external traffic.
+The application is deployed inside an EKS cluster and exposed to the internet using a Kubernetes Service of type LoadBalancer, which provisions an AWS Classic Load Balancer to handle external traffic.
 
 The project covers the complete deployment workflow, starting from setting up an Ubuntu EC2 instance and installing the required tools to creating an EKS cluster, deploying NGINX, and accessing the application through a public endpoint.
 
 This is a hands-on cloud and DevOps project focused on understanding Kubernetes orchestration and AWS infrastructure.
 
-## 🎯 Project Objectives
+Project Objectives
 
 - Understand the fundamentals of Amazon EKS and Kubernetes.
 - Set up an Ubuntu EC2 instance for cluster management.
@@ -20,7 +20,7 @@ This is a hands-on cloud and DevOps project focused on understanding Kubernetes 
 - Expose the application using a Kubernetes LoadBalancer Service.
 - Access the deployed NGINX application through a public endpoint.
 
-## 🛠️ Technologies Used
+Technologies Used
 
 | Technology | Purpose |
 |---|---|
@@ -32,9 +32,8 @@ This is a hands-on cloud and DevOps project focused on understanding Kubernetes 
 | kubectl | Kubernetes cluster management |
 | eksctl | EKS cluster creation and management |
 | AWS Classic Load Balancer | Exposes the application to external traffic |
-| Ubuntu | Operating system |
 
-## 🏗️ Architecture Diagram
+Architecture Diagram
 
 The following diagram illustrates the overall architecture of the project.
 
@@ -50,7 +49,9 @@ flowchart TD
     I --> F
 ```
 
-## ⚙️ Project Workflow
+
+
+Project Workflow
 
 The project was implemented through the following steps:
 
@@ -68,7 +69,7 @@ The project was implemented through the following steps:
 
 7. **External Access** – Retrieved the LoadBalancer endpoint and accessed the NGINX application through a web browser.
 
-## 📂 Repository Structure
+Repository Structure
 
 ```text
 aws-eks-nginx-deployment/
@@ -100,21 +101,20 @@ aws-eks-nginx-deployment/
     └── 10-nginx-homepage.png
 ```
 
-## 📸 Project Implementation Screenshots
+Project Implementation Screenshots
 
 Screenshots of the implementation are available in the `screenshots/` directory.
 
 They document the major stages of the project, including:
 
 - EC2 instance creation.
-- Installation of required tools.
 - EKS cluster creation.
-- Kubernetes node and pod verification.
-- NGINX deployment.
 - LoadBalancer service creation.
+- Healthy targets
+- Networking provisioned by eksctl
 - Successful access to the NGINX web page.
 
-## 📚 Key Learnings
+Key Learnings
 
 Through this project, I gained practical experience in:
 
@@ -127,13 +127,13 @@ Through this project, I gained practical experience in:
 - Using AWS CLI, kubectl, and eksctl.
 - Troubleshooting basic cloud and Kubernetes deployment issues.
 
-## ✅ Project Outcome
+Project Outcome
 
 Successfully deployed an NGINX web application on Amazon EKS and exposed it to external users through a Kubernetes LoadBalancer Service.
 
 This project helped me understand how AWS infrastructure and Kubernetes work together to deploy and expose containerized applications.
 
-## 👩‍💻 About Me
+About Me
 
 I am an aspiring DevOps Engineer interested in cloud computing, automation, containerization, and infrastructure management.
 
